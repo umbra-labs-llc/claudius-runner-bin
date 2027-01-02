@@ -2,8 +2,8 @@
 class ClaudiusRunner < Formula
   desc "Keeps one macOS VM on this Mac for Claudius's agents to build and test in"
   homepage "https://github.com/umbra-labs-llc/claudius-runner-bin"
-  url "https://github.com/umbra-labs-llc/claudius-runner-bin/releases/download/v0.6.1/claudius-runner-0.6.1-aarch64-apple-darwin.tar.gz"
-  sha256 "1325851f594ec1e526aedd8a29238676414952d434c8fd6e695a7a3a1eb6b07d"
+  url "https://github.com/umbra-labs-llc/claudius-runner-bin/releases/download/v0.7.0/claudius-runner-0.7.0-aarch64-apple-darwin.tar.gz"
+  sha256 "8bff76eeea80b69597a86c96213c24854411a3e82e644fd4b828dd28444dc60f"
   license :cannot_represent
 
   depends_on arch: :arm64
